@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://diw6q18y5nlrq"]
+
+[ext_resource type="Texture2D" uid="uid://dd0ebnsn0kbhi" path="res://Assets/Noche/papel.png" id="2_epxq2"]
+[ext_resource type="Texture2D" uid="uid://bamaid6eiknbn" path="res://Assets/Moustros/Quimera/Atq1.png" id="2_x8pom"]
+[ext_resource type="Script" uid="uid://btgiaq7p52qpm" path="res://dificil_3.gd" id="2_ywylu"]
+[ext_resource type="Texture2D" uid="uid://beklaftvdrjq0" path="res://Assets/Moustros/Quimera/Atq2.png" id="3_pasbr"]
+[ext_resource type="Texture2D" uid="uid://br7ocyfj6ocrt" path="res://Assets/Noche/piedra.png" id="3_ywylu"]
+[ext_resource type="Texture2D" uid="uid://brbldfddkvf51" path="res://Assets/Moustros/Quimera/Atq3.png" id="4_6mcfu"]
+[ext_resource type="Texture2D" uid="uid://bex3f4jttrxhn" path="res://Assets/Noche/tijera.png" id="4_8nqsu"]
+[ext_resource type="Texture2D" uid="uid://b1c33h7us1qjn" path="res://Assets/Moustros/Quimera/Cam2.png" id="5_ql1eb"]
+[ext_resource type="Texture2D" uid="uid://dawoscce0qrq3" path="res://Assets/Moustros/Quimera/Cam3.png" id="6_pbcud"]
+[ext_resource type="Texture2D" uid="uid://d3f2f2qct7mth" path="res://Assets/Moustros/Quimera/Daño1.png" id="7_7uit4"]
+[ext_resource type="Texture2D" uid="uid://dtj1ihemiqqug" path="res://Assets/Moustros/Quimera/Daño2.png" id="8_myqwb"]
+[ext_resource type="Texture2D" uid="uid://c2r3mc3vqck0o" path="res://Assets/Moustros/Quimera/Daño3.png" id="9_trd3p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1x46f"]
+atlas = ExtResource("2_x8pom")
+region = Rect2(0, 0, 1100, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jct8w"]
+atlas = ExtResource("3_pasbr")
+region = Rect2(0, 0, 1081, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ikdv3"]
+atlas = ExtResource("4_6mcfu")
+region = Rect2(0, 0, 1272, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pieqi"]
+atlas = ExtResource("5_ql1eb")
+region = Rect2(0, 0, 1100, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iybti"]
+atlas = ExtResource("6_pbcud")
+region = Rect2(0, 0, 1100, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_maj2c"]
+atlas = ExtResource("7_7uit4")
+region = Rect2(0, 0, 1100, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ajbe"]
+atlas = ExtResource("8_myqwb")
+region = Rect2(0, 0, 1100, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqjp4"]
+atlas = ExtResource("9_trd3p")
+region = Rect2(0, 0, 1100, 750)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_epxq2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1x46f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jct8w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ikdv3")
+}],
+"loop": 1,
+"name": &"Ataque",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pieqi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iybti")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_maj2c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ajbe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqjp4")
+}],
+"loop": 1,
+"name": &"Daño",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xvh04"]
+size = Vector2(580, 535)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4a6b8"]
+size = Vector2(85, 536.99994)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fk53s"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0o5vh"]
+bg_color = Color(0, 0.22352941, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x8pom"]
+bg_color = Color(0, 1, 0.18431373, 1)
+
+[node name="Dificil3" type="TextureRect" unique_id=1095689871]
+z_index = 1
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.5, 0.5)
+script = ExtResource("2_ywylu")
+
+[node name="Movimientos" type="AnimatedSprite2D" parent="." unique_id=479004673]
+position = Vector2(180.2601, 273.64307)
+scale = Vector2(0.7270645, 0.7243816)
+sprite_frames = SubResource("SpriteFrames_epxq2")
+animation = &"Daño"
+frame = 2
+frame_progress = 0.0042362404
+
+[node name="cuerpo" type="Area2D" parent="." unique_id=231105657]
+position = Vector2(282, 274)
+collision_mask = 0
+
+[node name="cuerpo" type="CollisionShape2D" parent="cuerpo" unique_id=1385036399]
+position = Vector2(8, -7.5)
+shape = SubResource("RectangleShape2D_xvh04")
+
+[node name="ataque" type="Area2D" parent="." unique_id=1403919159]
+position = Vector2(-32.5, 274)
+collision_layer = 0
+
+[node name="ataquecolicion" type="CollisionShape2D" parent="ataque" unique_id=1503811786]
+position = Vector2(-10, -4.4999695)
+shape = SubResource("RectangleShape2D_4a6b8")
+debug_color = Color(0.9882353, 0, 0, 0.41960785)
+
+[node name="Escudo" type="ProgressBar" parent="." unique_id=855360547]
+layout_mode = 0
+offset_left = 18.000015
+offset_top = -30.0
+offset_right = 502.0
+theme_override_styles/background = SubResource("StyleBoxFlat_fk53s")
+theme_override_styles/fill = SubResource("StyleBoxFlat_0o5vh")
+max_value = 300.0
+step = 1.0
+show_percentage = false
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=1836404020]
+layout_mode = 0
+offset_left = 18.000015
+offset_top = -73.0
+offset_right = 502.0
+offset_bottom = -43.0
+theme_override_styles/background = SubResource("StyleBoxFlat_fk53s")
+theme_override_styles/fill = SubResource("StyleBoxFlat_x8pom")
+max_value = 500.0
+step = 1.0
+show_percentage = false
+
+[node name="Papel" type="TextureRect" parent="." unique_id=772717332]
+layout_mode = 0
+offset_left = -64.00003
+offset_top = -82.00003
+offset_right = 103.99997
+offset_bottom = 139.99997
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_epxq2")
+
+[node name="Roca" type="TextureRect" parent="." unique_id=933950720]
+visible = false
+layout_mode = 0
+offset_left = -75.99997
+offset_top = -82.0
+offset_right = 152.00003
+offset_bottom = 140.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_ywylu")
+
+[node name="Tijeras" type="TextureRect" parent="." unique_id=819256331]
+visible = false
+layout_mode = 0
+offset_left = -63.99997
+offset_top = -82.0
+offset_right = 104.00003
+offset_bottom = 140.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("4_8nqsu")

@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://rpcey4nw6fn6"]
+
+[ext_resource type="Script" uid="uid://b506ds63bst0" path="res://final.gd" id="1_6gx7d"]
+[ext_resource type="Texture2D" uid="uid://cfknkcc0dcsix" path="res://Assets/Menu/f1.png" id="1_fp1em"]
+[ext_resource type="Texture2D" uid="uid://68xrbxgfdrai" path="res://Assets/Menu/f2.png" id="2_6gx7d"]
+[ext_resource type="Texture2D" uid="uid://bk1frq8ht62a5" path="res://Assets/Menu/f3.png" id="3_bhfh8"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="4_7ijlv"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="5_awkn3"]
+
+[sub_resource type="Theme" id="Theme_2r1ho"]
+
+[node name="Final" type="ColorRect" unique_id=1430877186]
+offset_right = 1603.0
+offset_bottom = 722.0
+theme = SubResource("Theme_2r1ho")
+color = Color(0.9607843, 0.92156863, 0.8392157, 1)
+script = ExtResource("1_6gx7d")
+
+[node name="1" type="TextureRect" parent="." unique_id=1707551266]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 9.0
+offset_right = 1396.0
+offset_bottom = 712.0
+texture = ExtResource("1_fp1em")
+
+[node name="2" type="TextureRect" parent="." unique_id=1211667772]
+visible = false
+layout_mode = 0
+offset_left = 209.0
+offset_top = 25.0
+offset_right = 1409.0
+offset_bottom = 695.0
+texture = ExtResource("2_6gx7d")
+
+[node name="3" type="TextureRect" parent="." unique_id=886501973]
+visible = false
+layout_mode = 0
+offset_left = 225.0
+offset_top = 18.0
+offset_right = 1375.0
+offset_bottom = 693.0
+texture = ExtResource("3_bhfh8")
+
+[node name="Label" type="Label" parent="3" unique_id=24581057]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 626.0
+offset_right = 755.0
+offset_bottom = 682.0
+theme_override_colors/font_color = Color(1, 1, 0.8117647, 1)
+theme_override_colors/font_shadow_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_colors/font_outline_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_7ijlv")
+theme_override_font_sizes/font_size = 40
+text = "Gracias Por Jugar"
+
+[node name="Anterior" type="TextureButton" parent="." unique_id=395617084]
+visible = false
+layout_mode = 0
+offset_left = 6.000031
+offset_top = 633.6071
+offset_right = 1606.0
+offset_bottom = 1047.6072
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("5_awkn3")
+
+[node name="Label" type="Label" parent="Anterior" unique_id=2058010474]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_7ijlv")
+theme_override_font_sizes/font_size = 200
+text = "Anterior"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Siguiente" type="TextureButton" parent="." unique_id=1386682968]
+layout_mode = 0
+offset_left = 1275.0001
+offset_top = 633.6071
+offset_right = 2875.0
+offset_bottom = 1047.6072
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("5_awkn3")
+
+[node name="Label" type="Label" parent="Siguiente" unique_id=248344084]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_7ijlv")
+theme_override_font_sizes/font_size = 200
+text = "Siguiente"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Omitir" type="TextureButton" parent="." unique_id=268741122]
+layout_mode = 0
+offset_left = 1276.0001
+offset_top = 4.607056
+offset_right = 2876.0
+offset_bottom = 418.60706
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("5_awkn3")
+
+[node name="Label" type="Label" parent="Omitir" unique_id=1006553689]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_7ijlv")
+theme_override_font_sizes/font_size = 200
+text = "Omitir"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Empezar" type="TextureButton" parent="." unique_id=301095994]
+layout_mode = 0
+offset_left = 1275.0001
+offset_top = 633.6071
+offset_right = 2875.0
+offset_bottom = 1047.6072
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("5_awkn3")
+
+[node name="Label" type="Label" parent="Empezar" unique_id=1656908898]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_7ijlv")
+theme_override_font_sizes/font_size = 200
+text = "Menu Inicial"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Anterior" to="." method="_on_anterior_pressed"]
+[connection signal="pressed" from="Siguiente" to="." method="_on_siguiente_pressed"]
+[connection signal="pressed" from="Omitir" to="." method="_on_omitir_pressed"]
+[connection signal="pressed" from="Empezar" to="." method="_on_empezar_pressed"]

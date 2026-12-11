@@ -1,0 +1,380 @@
+[gd_scene format=3 uid="uid://d1i3iglte5ubp"]
+
+[ext_resource type="Script" uid="uid://ce4ga5u8qi7cc" path="res://noche.gd" id="1_upk0d"]
+[ext_resource type="Texture2D" uid="uid://cx68gbr16fqcv" path="res://Assets/Noche/noche.png" id="1_vcooc"]
+[ext_resource type="Texture2D" uid="uid://bjgvyy6ebcv28" path="res://Assets/Noche/Tablero.png" id="2_6nrwb"]
+[ext_resource type="Texture2D" uid="uid://jg1267isaaik" path="res://Assets/Noche/casa Noche.png" id="2_skj3d"]
+[ext_resource type="Texture2D" uid="uid://jsovapnlfet4" path="res://Assets/Noche/Luna.png" id="3_rfyed"]
+[ext_resource type="Texture2D" uid="uid://bssyofoyss8ob" path="res://Assets/Noche/3.png" id="3_txkm7"]
+[ext_resource type="Texture2D" uid="uid://cm1p4tr8xpqm7" path="res://Assets/Noche/fogata.png" id="3_x1ebg"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="4_8f3sa"]
+[ext_resource type="Texture2D" uid="uid://d4bojee7i4bhi" path="res://Assets/Noche/1.png" id="4_cfkqm"]
+[ext_resource type="Texture2D" uid="uid://bco8581j1acah" path="res://Assets/Noche/2.png" id="6_rpgi2"]
+[ext_resource type="Texture2D" uid="uid://rhaewo2b57af" path="res://Assets/Noche/4.png" id="7_5lbuo"]
+[ext_resource type="Script" uid="uid://cnogs3yrdcs8c" path="res://casanoche.gd" id="8_upk0d"]
+[ext_resource type="Script" uid="uid://8dt28wem78f1" path="res://btn_pausa.gd" id="9_x1ebg"]
+[ext_resource type="Script" uid="uid://bo1bhylr3hiwh" path="res://mejoras.gd" id="10_nhjf1"]
+[ext_resource type="Texture2D" uid="uid://6rsovkij3wsa" path="res://Assets/Noche/pausa.png" id="11_rpgi2"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="13_5lbuo"]
+[ext_resource type="PackedScene" uid="uid://b6him3f2mft47" path="res://pop_pausa.tscn" id="14_5lbuo"]
+[ext_resource type="PackedScene" uid="uid://cw5c80gb0eg8m" path="res://popup_mejora_pers.tscn" id="15_l2i0l"]
+[ext_resource type="PackedScene" uid="uid://dtuh4p1au0lu" path="res://popup_casa.tscn" id="16_1drtu"]
+[ext_resource type="Script" uid="uid://bbml4ewmimhda" path="res://comida.gd" id="16_s073x"]
+[ext_resource type="Script" uid="uid://k8cmcecwoly5" path="res://continuar.gd" id="17_kfo2o"]
+[ext_resource type="PackedScene" uid="uid://dj5e6wm2k1lw2" path="res://popup_comida.tscn" id="17_lvlro"]
+[ext_resource type="PackedScene" uid="uid://1kbtrbqye3jc" path="res://popup_sig_dia.tscn" id="18_lvlro"]
+[ext_resource type="PackedScene" uid="uid://dsbo66p0bg3at" path="res://guardar_datos.tscn" id="24_q1pc4"]
+[ext_resource type="PackedScene" uid="uid://doycv7kynol13" path="res://tuto_noche.tscn" id="25_sa3a0"]
+[ext_resource type="PackedScene" uid="uid://7pqoa8ybfw04" path="res://musica.tscn" id="26_5s16a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_skj3d"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x1ebg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfkqm"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a5igk"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_txkm7"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Noche" type="Node2D" unique_id=433087206]
+script = ExtResource("1_upk0d")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1155038043]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_vcooc")
+
+[node name="4" type="TextureRect" parent="TextureRect" unique_id=623453507]
+layout_mode = 0
+offset_left = 937.99994
+offset_top = 339.0
+offset_right = 1657.0
+offset_bottom = 1322.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_txkm7")
+
+[node name="1" type="TextureRect" parent="TextureRect" unique_id=17542796]
+layout_mode = 0
+offset_left = 830.0
+offset_top = 455.0
+offset_right = 1406.0
+offset_bottom = 913.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_x1ebg")
+
+[node name="2" type="TextureRect" parent="TextureRect" unique_id=1786289796]
+layout_mode = 0
+offset_left = 1076.0
+offset_top = 488.0
+offset_right = 1916.0
+offset_bottom = 1046.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("4_cfkqm")
+
+[node name="3" type="TextureRect" parent="TextureRect" unique_id=181237476]
+layout_mode = 0
+offset_left = 667.0
+offset_top = 441.0
+offset_right = 1452.0
+offset_bottom = 1275.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("6_rpgi2")
+
+[node name="Casa" type="TextureButton" parent="." unique_id=750992982]
+offset_left = 66.00001
+offset_top = 278.00003
+offset_right = 1189.0
+offset_bottom = 1015.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("2_skj3d")
+script = ExtResource("8_upk0d")
+
+[node name="Label" type="Label" parent="Casa" unique_id=1510618620]
+layout_mode = 0
+offset_left = 400.00006
+offset_top = -185.00006
+offset_right = 1633.0
+offset_bottom = -45.00006
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 100
+text = "Clic para mejorar la casa"
+
+[node name="Label2" type="Label" parent="Casa" unique_id=1351726758]
+layout_mode = 0
+offset_left = 812.5
+offset_top = -12.500053
+offset_right = 974.5
+offset_bottom = 127.49995
+rotation = -0.39618975
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 100
+text = "<--"
+
+[node name="Mejoras" type="TextureButton" parent="." unique_id=858481559]
+offset_left = 1256.0
+offset_top = 278.0
+offset_right = 1844.0
+offset_bottom = 1146.0
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("7_5lbuo")
+script = ExtResource("10_nhjf1")
+
+[node name="Label2" type="Label" parent="Mejoras" unique_id=2079861950]
+layout_mode = 0
+offset_left = 63.33342
+offset_top = 136.66666
+offset_right = 225.33342
+offset_bottom = 276.66666
+rotation = -2.380629
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 100
+text = "<--"
+
+[node name="Label" type="Label" parent="Mejoras" unique_id=936195087]
+layout_mode = 0
+offset_left = -1236.6667
+offset_top = -206.66667
+offset_right = 203.33325
+offset_bottom = -66.66667
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 100
+text = "Clic para mejorar personajes"
+
+[node name="tablero" type="TextureRect" parent="." unique_id=1602269134]
+offset_left = 12.0
+offset_top = 13.0
+offset_right = 1587.0
+offset_bottom = 192.0
+texture = ExtResource("2_6nrwb")
+
+[node name="luna" type="TextureRect" parent="tablero" unique_id=520536065]
+layout_mode = 0
+offset_left = 1388.0
+offset_top = 13.0
+offset_right = 1608.0
+offset_bottom = 235.0
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("3_rfyed")
+
+[node name="Monedas" type="Label" parent="tablero" unique_id=521964668]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 149.0
+offset_right = 145.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 20
+text = "999999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Comida" type="Label" parent="tablero" unique_id=168569007]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 149.0
+offset_right = 290.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 20
+text = "99999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Dia" type="Label" parent="tablero" unique_id=1142397534]
+layout_mode = 0
+offset_left = 1311.0
+offset_top = 111.0
+offset_right = 1544.0
+offset_bottom = 158.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 30
+text = "Noche: 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Chiikawa" type="Button" parent="tablero" unique_id=1486342367]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 6.0
+offset_right = 450.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_skj3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x1ebg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cfkqm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_a5igk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_txkm7")
+
+[node name="Hachiware" type="Button" parent="tablero" unique_id=1885234476]
+layout_mode = 0
+offset_left = 487.0
+offset_top = 6.0
+offset_right = 616.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_skj3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x1ebg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cfkqm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_a5igk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_txkm7")
+
+[node name="Usagi" type="Button" parent="tablero" unique_id=1300441280]
+layout_mode = 0
+offset_left = 653.0
+offset_top = 6.0
+offset_right = 782.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_skj3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x1ebg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cfkqm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_a5igk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_txkm7")
+
+[node name="Kuri-Manju" type="Button" parent="tablero" unique_id=180949143]
+layout_mode = 0
+offset_left = 818.0
+offset_top = 6.0
+offset_right = 947.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_skj3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x1ebg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cfkqm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_a5igk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_txkm7")
+
+[node name="Momonga" type="Button" parent="tablero" unique_id=1340385819]
+layout_mode = 0
+offset_left = 985.0
+offset_top = 6.0
+offset_right = 1114.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_skj3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x1ebg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cfkqm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_a5igk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_txkm7")
+
+[node name="Rakko" type="Button" parent="tablero" unique_id=400702886]
+layout_mode = 0
+offset_left = 1151.0
+offset_top = 6.0
+offset_right = 1280.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_skj3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x1ebg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cfkqm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_a5igk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_txkm7")
+
+[node name="BtnPausa" type="TextureButton" parent="." unique_id=261300010]
+offset_left = 1501.0
+offset_top = 202.0
+offset_right = 1594.0
+offset_bottom = 274.0
+texture_normal = ExtResource("11_rpgi2")
+script = ExtResource("9_x1ebg")
+
+[node name="Comida" type="TextureButton" parent="." unique_id=498462846]
+offset_left = 288.0
+offset_top = 603.0
+offset_right = 1888.0
+offset_bottom = 1017.0
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("13_5lbuo")
+script = ExtResource("16_s073x")
+
+[node name="Label" type="Label" parent="Comida" unique_id=693625052]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 16.0
+offset_right = 1584.0
+offset_bottom = 404.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 170
+text = "Comprar Comida"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Continuar" type="TextureButton" parent="." unique_id=1301484000]
+offset_left = 893.0
+offset_top = 606.0
+offset_right = 2493.0
+offset_bottom = 1020.0
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("13_5lbuo")
+script = ExtResource("17_kfo2o")
+
+[node name="Label" type="Label" parent="Continuar" unique_id=1162744791]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 16.0
+offset_right = 1584.0
+offset_bottom = 404.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("4_8f3sa")
+theme_override_font_sizes/font_size = 170
+text = "Siguiente Dia"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PopupMejoraPers" parent="." unique_id=940185409 instance=ExtResource("15_l2i0l")]
+visible = false
+offset_left = 410.0
+offset_right = 1197.0
+
+[node name="popup Casa" parent="." unique_id=911207571 instance=ExtResource("16_1drtu")]
+visible = false
+offset_left = 411.0
+offset_top = 3.0
+offset_right = 1198.0
+offset_bottom = 717.0
+
+[node name="PopupComida" parent="." unique_id=78079832 instance=ExtResource("17_lvlro")]
+visible = false
+offset_left = 411.0
+offset_top = 1.0
+offset_right = 1198.0
+offset_bottom = 715.0
+
+[node name="PopupSigDia" parent="." unique_id=1603540890 instance=ExtResource("18_lvlro")]
+visible = false
+offset_left = 389.0
+offset_top = 218.0
+offset_right = 2039.0
+offset_bottom = 932.0
+
+[node name="PopPausa" parent="." unique_id=680999704 instance=ExtResource("14_5lbuo")]
+visible = false
+offset_left = 416.0
+offset_right = 1189.0
+offset_bottom = 710.0
+
+[node name="GuardarDatos" parent="." unique_id=875991806 instance=ExtResource("24_q1pc4")]
+visible = false
+offset_left = 408.99994
+offset_top = 102.99999
+offset_right = 1533.2856
+offset_bottom = 817.0
+
+[node name="TutoNoche" parent="." unique_id=1769434994 instance=ExtResource("25_sa3a0")]
+visible = false
+offset_left = 157.99998
+offset_right = 1174.0
+offset_bottom = 572.0
+
+[node name="Musica" parent="." unique_id=1011411627 instance=ExtResource("26_5s16a")]
+visible = false
+offset_left = 410.0
+offset_top = 2.0
+offset_right = 1197.0
+offset_bottom = 716.0
+
+[connection signal="pressed" from="BtnPausa" to="BtnPausa" method="_on_pressed"]

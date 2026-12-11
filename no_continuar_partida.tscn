@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://b12f28hgaorfp"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_fddqx"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_25jyy"]
+[ext_resource type="Script" uid="uid://bosci2txm2pld" path="res://no_continuar_partida.gd" id="2_c5erv"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="3_c5erv"]
+
+[node name="NoContinuarPartida" type="TextureRect" unique_id=875991806]
+offset_right = 1124.2856
+offset_bottom = 714.0
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("1_fddqx")
+script = ExtResource("2_c5erv")
+
+[node name="inicio" type="Label" parent="." unique_id=155870440]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 35.0
+offset_right = 1079.9999
+offset_bottom = 492.85712
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_25jyy")
+theme_override_font_sizes/font_size = 80
+text = "No se encontro
+una partida guardada"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Regresar" type="TextureButton" parent="." unique_id=1644778558]
+layout_mode = 0
+offset_left = 330.286
+offset_top = 504.1786
+offset_right = 1930.2865
+offset_bottom = 918.1786
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("3_c5erv")
+
+[node name="Label" type="Label" parent="Regresar" unique_id=221835303]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_25jyy")
+theme_override_font_sizes/font_size = 150
+text = "Regresar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]

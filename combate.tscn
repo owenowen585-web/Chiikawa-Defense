@@ -1,0 +1,256 @@
+[gd_scene format=3 uid="uid://cbknj8xhdk35t"]
+
+[ext_resource type="Script" uid="uid://cgssvtbtnx3rn" path="res://combate.gd" id="1_c8w5r"]
+[ext_resource type="Texture2D" uid="uid://db0ngjmupyos" path="res://Assets/Combate/fondo.png" id="1_cwipj"]
+[ext_resource type="Texture2D" uid="uid://b0ohrywyuwlbb" path="res://Assets/Combate/Tablero.png" id="2_cwbht"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="3_c8w5r"]
+[ext_resource type="Texture2D" uid="uid://ffruabmrhprb" path="res://Assets/Combate/pausa.png" id="4_sxvnc"]
+[ext_resource type="Texture2D" uid="uid://jj7oemlqe42q" path="res://Assets/Combate/timer.png" id="5_7y3un"]
+[ext_resource type="Script" uid="uid://8dt28wem78f1" path="res://btn_pausa.gd" id="6_sxvnc"]
+[ext_resource type="PackedScene" uid="uid://b6him3f2mft47" path="res://pop_pausa.tscn" id="7_sxvnc"]
+[ext_resource type="PackedScene" uid="uid://n2gqo4hncido" path="res://casa.tscn" id="10_7y3un"]
+[ext_resource type="PackedScene" uid="uid://i74nyhyukv7w" path="res://popup_derrota.tscn" id="10_imppe"]
+[ext_resource type="PackedScene" uid="uid://c3w7ysvvlh11j" path="res://popup_eleccion.tscn" id="11_7y3un"]
+[ext_resource type="PackedScene" uid="uid://byp0mrmdjtmbj" path="res://popup_victoria.tscn" id="11_imppe"]
+[ext_resource type="PackedScene" uid="uid://dsbo66p0bg3at" path="res://guardar_datos.tscn" id="13_wyjxj"]
+[ext_resource type="PackedScene" uid="uid://bblm8fplo5jis" path="res://tuto_combate.tscn" id="14_xdsp7"]
+[ext_resource type="PackedScene" uid="uid://7pqoa8ybfw04" path="res://musica.tscn" id="15_5dpug"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fyk51"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_33rjl"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3bvq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l1fvp"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6pq0y"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Combate" type="Node2D" unique_id=954244594]
+script = ExtResource("1_c8w5r")
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=1821223570]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_cwipj")
+
+[node name="tablero" type="TextureRect" parent="." unique_id=1882161082]
+offset_left = 13.0
+offset_top = 13.0
+offset_right = 1588.0
+offset_bottom = 192.0
+texture = ExtResource("2_cwbht")
+
+[node name="Monedas" type="Label" parent="tablero" unique_id=922389667]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 149.0
+offset_right = 145.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_c8w5r")
+theme_override_font_sizes/font_size = 20
+text = "999999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Comida" type="Label" parent="tablero" unique_id=417076840]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 149.0
+offset_right = 290.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_c8w5r")
+theme_override_font_sizes/font_size = 20
+text = "99999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Dia" type="Label" parent="tablero" unique_id=671336959]
+layout_mode = 0
+offset_left = 1311.0
+offset_top = 111.0
+offset_right = 1544.0
+offset_bottom = 158.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_c8w5r")
+theme_override_font_sizes/font_size = 30
+text = "Dia: 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Chiikawa" type="Button" parent="tablero" unique_id=458633095]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 6.0
+offset_right = 450.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Hachiware" type="Button" parent="tablero" unique_id=1464086386]
+layout_mode = 0
+offset_left = 487.0
+offset_top = 6.0
+offset_right = 616.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Usagi" type="Button" parent="tablero" unique_id=674111829]
+layout_mode = 0
+offset_left = 653.0
+offset_top = 6.0
+offset_right = 782.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Kuri-Manju" type="Button" parent="tablero" unique_id=1234681405]
+layout_mode = 0
+offset_left = 818.0
+offset_top = 6.0
+offset_right = 947.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Momonga" type="Button" parent="tablero" unique_id=768220429]
+layout_mode = 0
+offset_left = 985.0
+offset_top = 6.0
+offset_right = 1114.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Rakko" type="Button" parent="tablero" unique_id=1533314091]
+layout_mode = 0
+offset_left = 1151.0
+offset_top = 6.0
+offset_right = 1280.0
+offset_bottom = 175.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Reloj" type="TextureRect" parent="." unique_id=229869267]
+offset_left = 696.0
+offset_top = 192.00002
+offset_right = 1403.0
+offset_bottom = 576.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("5_7y3un")
+
+[node name="contador" type="Label" parent="Reloj" unique_id=1016979331]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.89400005
+offset_left = 40.00004
+offset_top = 43.333344
+offset_right = -40.333435
+offset_bottom = 0.037322998
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("3_c8w5r")
+theme_override_font_sizes/font_size = 170
+text = "02:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnPausa" type="TextureButton" parent="." unique_id=720381787]
+offset_left = 1501.0
+offset_top = 202.0
+offset_right = 1594.0
+offset_bottom = 274.0
+texture_normal = ExtResource("4_sxvnc")
+script = ExtResource("6_sxvnc")
+
+[node name="Casa" parent="." unique_id=1537683135 instance=ExtResource("10_7y3un")]
+offset_left = 38.000004
+offset_top = 392.99997
+offset_right = 362.0
+offset_bottom = 600.0
+scale = Vector2(1.12, 1.12)
+
+[node name="PopupEleccion" parent="." unique_id=940185409 instance=ExtResource("11_7y3un")]
+visible = false
+z_index = 2
+offset_left = 409.0
+offset_right = 1196.0
+
+[node name="PopupDerrota" parent="." unique_id=875991806 instance=ExtResource("10_imppe")]
+visible = false
+z_index = 2
+offset_left = 407.00003
+offset_top = 99.99999
+offset_right = 1531.2856
+offset_bottom = 814.0
+
+[node name="PopupVictoria" parent="." unique_id=922469197 instance=ExtResource("11_imppe")]
+visible = false
+z_index = 2
+offset_left = 412.0
+offset_top = 10.0
+offset_right = 1199.0
+offset_bottom = 724.0
+
+[node name="PopPausa" parent="." unique_id=680999704 instance=ExtResource("7_sxvnc")]
+visible = false
+z_index = 2
+offset_left = 412.0
+offset_right = 1185.0
+offset_bottom = 710.0
+
+[node name="GuardarDatos" parent="." unique_id=972875442 instance=ExtResource("13_wyjxj")]
+visible = false
+z_index = 2
+offset_left = 408.99997
+offset_top = 97.99998
+offset_right = 1533.2856
+offset_bottom = 812.0
+
+[node name="TutoCombate" parent="." unique_id=1769434994 instance=ExtResource("14_xdsp7")]
+visible = false
+offset_left = 172.99998
+offset_right = 1197.0
+offset_bottom = 572.0
+
+[node name="Musica" parent="." unique_id=1011411627 instance=ExtResource("15_5dpug")]
+visible = false
+offset_left = 408.0
+offset_right = 1195.0
+
+[connection signal="pressed" from="tablero/Chiikawa" to="." method="_on_chiikawa_pressed"]
+[connection signal="pressed" from="tablero/Hachiware" to="." method="_on_hachiware_pressed"]
+[connection signal="pressed" from="tablero/Usagi" to="." method="_on_usagi_pressed"]
+[connection signal="pressed" from="tablero/Kuri-Manju" to="." method="_on_kuri_manju_pressed"]
+[connection signal="pressed" from="tablero/Momonga" to="." method="_on_momonga_pressed"]
+[connection signal="pressed" from="tablero/Rakko" to="." method="_on_rakko_pressed"]
+[connection signal="pressed" from="BtnPausa" to="." method="_on_btn_pausa_pressed"]
+[connection signal="pressed" from="BtnPausa" to="BtnPausa" method="_on_pressed"]

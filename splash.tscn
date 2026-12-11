@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://b6gquxgwxsb2j"]
+
+[ext_resource type="Script" uid="uid://bwsqose0sstc" path="res://splash.gd" id="1_50j67"]
+[ext_resource type="VideoStream" uid="uid://dbulrm0j43h1p" path="res://Assets/Menu/crimson-cinderella-intro.ogv" id="2_13jq6"]
+
+[node name="Splash" type="Control" unique_id=1833773082]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_50j67")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=827309539]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VideoPlayer" type="VideoStreamPlayer" parent="." unique_id=567260199]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 186.00002
+offset_top = 9.000001
+offset_right = 506.0
+offset_bottom = 369.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.65, 0.65)
+stream = ExtResource("2_13jq6")

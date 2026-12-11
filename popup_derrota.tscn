@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://i74nyhyukv7w"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_fcuf4"]
+[ext_resource type="Script" uid="uid://cer8gdhugxwt4" path="res://popup_derrota.gd" id="2_cc5b0"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_lmunb"]
+[ext_resource type="Texture2D" uid="uid://bl2enx4q3eklj" path="res://Assets/Combate/Derrota.png" id="3_cc5b0"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="4_d8jkp"]
+
+[node name="PopupDerrota" type="TextureRect" unique_id=875991806]
+offset_right = 1124.2856
+offset_bottom = 714.0
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("1_fcuf4")
+script = ExtResource("2_cc5b0")
+
+[node name="inicio" type="Label" parent="." unique_id=155870440]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 35.0
+offset_right = 1079.9999
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_lmunb")
+theme_override_font_sizes/font_size = 80
+text = "Game Over"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1684748528]
+layout_mode = 0
+offset_left = 139.99998
+offset_top = 168.5715
+offset_right = 588.0
+offset_bottom = 692.57153
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("3_cc5b0")
+
+[node name="desc" type="Label" parent="." unique_id=807499971]
+layout_mode = 0
+offset_left = 54.285713
+offset_top = 564.28577
+offset_right = 1074.2856
+offset_bottom = 677.5715
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_lmunb")
+theme_override_font_sizes/font_size = 30
+text = "*Para ganar debes sobrevivir o derrotar al jefe,
+revisa que tipo es o mejora a los personajes*"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Reintentar" type="TextureButton" parent="." unique_id=1685955504]
+layout_mode = 0
+offset_left = 514.5714
+offset_top = 208.17859
+offset_right = 2114.5718
+offset_bottom = 622.1786
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("4_d8jkp")
+
+[node name="Label" type="Label" parent="Reintentar" unique_id=459881181]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_lmunb")
+theme_override_font_sizes/font_size = 150
+text = "Repetir Batalla"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="TextureButton" parent="." unique_id=1152597908]
+layout_mode = 0
+offset_left = 517.42847
+offset_top = 399.89276
+offset_right = 2117.4285
+offset_bottom = 813.89276
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("4_d8jkp")
+
+[node name="Label" type="Label" parent="Menu" unique_id=557032962]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_lmunb")
+theme_override_font_sizes/font_size = 150
+text = "Regresar al Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Reintentar" to="." method="_on_reintentar_pressed"]
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

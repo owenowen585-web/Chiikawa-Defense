@@ -1,0 +1,255 @@
+[gd_scene format=3 uid="uid://c3w7ysvvlh11j"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_fwoiw"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_tnhce"]
+[ext_resource type="Script" uid="uid://bdpxdwaqqpbna" path="res://popup_eleccion.gd" id="2_ye776"]
+[ext_resource type="Texture2D" uid="uid://byvqlgr0cnu2h" path="res://Assets/Combate/Moustro2S.png" id="3_afvcu"]
+[ext_resource type="Texture2D" uid="uid://dw5q23xb0xtod" path="res://Assets/Noche/moneda.png" id="4_ye776"]
+[ext_resource type="Texture2D" uid="uid://ce68vo578gt0a" path="res://Assets/Combate/ElefanteS.png" id="5_ye776"]
+[ext_resource type="Texture2D" uid="uid://dd0ebnsn0kbhi" path="res://Assets/Noche/papel.png" id="6_ei2o7"]
+[ext_resource type="Texture2D" uid="uid://br7ocyfj6ocrt" path="res://Assets/Noche/piedra.png" id="7_ufdfr"]
+[ext_resource type="Texture2D" uid="uid://bex3f4jttrxhn" path="res://Assets/Noche/tijera.png" id="8_bgy0f"]
+[ext_resource type="Texture2D" uid="uid://bqehowifxamw6" path="res://Assets/Combate/anokoS.png" id="10_mwng7"]
+
+[node name="PopupEleccion" type="TextureRect" unique_id=940185409]
+offset_left = -11.0
+offset_top = 4.0
+offset_right = 776.0
+offset_bottom = 718.0
+texture = ExtResource("1_fwoiw")
+script = ExtResource("2_ye776")
+
+[node name="inicio" type="Label" parent="." unique_id=1370844738]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 26.0
+offset_right = 755.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 70
+text = "Amenazas del Día"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="." unique_id=1920362835]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 587.0
+offset_right = 754.0
+offset_bottom = 679.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 25
+text = "*Selecciona un objetivo y dependiendo de la dificultad,
+daño hecho se calculara la recompensa*"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Facil" type="TextureButton" parent="." unique_id=1070940436]
+visible = false
+layout_mode = 0
+offset_left = 61.0
+offset_top = 198.0
+offset_right = 370.0
+offset_bottom = 507.0
+texture_normal = ExtResource("3_afvcu")
+
+[node name="desc2" type="Label" parent="Facil" unique_id=827010255]
+layout_mode = 0
+offset_left = -3.0
+offset_top = -42.0
+offset_right = 306.0
+offset_bottom = 1.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 30
+text = "Facil"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="moneda" type="TextureRect" parent="Facil" unique_id=1238409432]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 312.0
+offset_right = 262.0
+offset_bottom = 484.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_ye776")
+
+[node name="recompensaf" type="Label" parent="Facil" unique_id=1902185614]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 308.0
+offset_right = 238.0
+offset_bottom = 363.2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 30
+text = "+100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Papel" type="TextureRect" parent="Facil" unique_id=605832071]
+visible = false
+layout_mode = 0
+offset_left = 11.000004
+offset_top = 218.99998
+offset_right = 179.0
+offset_bottom = 441.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("6_ei2o7")
+
+[node name="Roca" type="TextureRect" parent="Facil" unique_id=900741175]
+layout_mode = 0
+offset_left = 2.0000076
+offset_top = 219.99998
+offset_right = 230.0
+offset_bottom = 442.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_ufdfr")
+
+[node name="Tijeras" type="TextureRect" parent="Facil" unique_id=1629449092]
+visible = false
+layout_mode = 0
+offset_left = 13.000004
+offset_top = 218.99998
+offset_right = 181.0
+offset_bottom = 441.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("8_bgy0f")
+
+[node name="Dificil" type="TextureButton" parent="." unique_id=1956560222]
+visible = false
+layout_mode = 0
+offset_left = 415.0
+offset_top = 197.0
+offset_right = 724.0
+offset_bottom = 506.0
+texture_normal = ExtResource("5_ye776")
+
+[node name="desc3" type="Label" parent="Dificil" unique_id=655326070]
+layout_mode = 0
+offset_top = -43.0
+offset_right = 309.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 30
+text = "Dificil"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="moneda" type="TextureRect" parent="Dificil" unique_id=1844976637]
+layout_mode = 0
+offset_left = 91.0
+offset_top = 312.0
+offset_right = 265.0
+offset_bottom = 484.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_ye776")
+
+[node name="recompensad" type="Label" parent="Dificil" unique_id=87377886]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 308.0
+offset_right = 245.0
+offset_bottom = 363.2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 30
+text = "+100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Papel" type="TextureRect" parent="Dificil" unique_id=287826394]
+visible = false
+layout_mode = 0
+offset_left = 12.0
+offset_top = 219.99994
+offset_right = 180.0
+offset_bottom = 441.99994
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("6_ei2o7")
+
+[node name="Roca" type="TextureRect" parent="Dificil" unique_id=1733327227]
+visible = false
+layout_mode = 0
+offset_left = 2.0
+offset_top = 220.99994
+offset_right = 230.0
+offset_bottom = 442.99994
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_ufdfr")
+
+[node name="Tijeras" type="TextureRect" parent="Dificil" unique_id=1864968954]
+visible = false
+layout_mode = 0
+offset_left = 14.0
+offset_top = 219.99994
+offset_right = 182.0
+offset_bottom = 441.99994
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("8_bgy0f")
+
+[node name="Especial" type="TextureButton" parent="." unique_id=707594846]
+layout_mode = 0
+offset_left = 236.0
+offset_top = 179.0
+offset_right = 545.0
+offset_bottom = 488.0
+texture_normal = ExtResource("10_mwng7")
+
+[node name="moneda" type="TextureRect" parent="Especial" unique_id=1815433114]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 312.0
+offset_right = 262.0
+offset_bottom = 484.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_ye776")
+
+[node name="recompensaesp" type="Label" parent="Especial" unique_id=656089733]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 314.0
+offset_right = 239.0
+offset_bottom = 363.2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tnhce")
+theme_override_font_sizes/font_size = 30
+text = "+100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Papel" type="TextureRect" parent="Especial" unique_id=983004541]
+visible = false
+layout_mode = 0
+offset_left = 11.000004
+offset_top = 218.99998
+offset_right = 179.0
+offset_bottom = 441.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("6_ei2o7")
+
+[node name="Roca" type="TextureRect" parent="Especial" unique_id=780536608]
+layout_mode = 0
+offset_left = 2.0000076
+offset_top = 219.99998
+offset_right = 230.0
+offset_bottom = 442.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_ufdfr")
+
+[node name="Tijeras" type="TextureRect" parent="Especial" unique_id=1182757031]
+visible = false
+layout_mode = 0
+offset_left = 13.000004
+offset_top = 218.99998
+offset_right = 181.0
+offset_bottom = 441.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("8_bgy0f")
+
+[connection signal="pressed" from="Facil" to="." method="_on_facil_pressed"]
+[connection signal="pressed" from="Dificil" to="." method="_on_dificil_pressed"]
+[connection signal="pressed" from="Especial" to="." method="_on_especial_pressed"]

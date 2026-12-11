@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://dq16biksg3urf"]
+
+[ext_resource type="Texture2D" uid="uid://buk53kyictesv" path="res://Assets/personajes/hachiware/hachicam1.png" id="2_8f6tp"]
+[ext_resource type="Script" uid="uid://yo34uq3b8ujl" path="res://personaje_combate.gd" id="2_8uklq"]
+[ext_resource type="Texture2D" uid="uid://x4abuxpg8qw" path="res://Assets/personajes/hachiware/hachicam2.png" id="3_2q2xt"]
+[ext_resource type="Texture2D" uid="uid://bex3f4jttrxhn" path="res://Assets/Noche/tijera.png" id="3_ylom2"]
+[ext_resource type="Texture2D" uid="uid://0gsm4ml30qyb" path="res://Assets/personajes/hachiware/hachicam3.png" id="4_l8kg1"]
+[ext_resource type="Texture2D" uid="uid://dnyckl2ebxwxs" path="res://Assets/personajes/hachiware/hachicom1.png" id="5_fkbat"]
+[ext_resource type="Texture2D" uid="uid://xap5cdhna3ld" path="res://Assets/personajes/hachiware/hachicom2.png" id="6_m7eok"]
+[ext_resource type="Texture2D" uid="uid://d01rj6d8kne4g" path="res://Assets/personajes/hachiware/hachicom3.png" id="7_6ayhj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8f6tp"]
+atlas = ExtResource("2_8f6tp")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2q2xt"]
+atlas = ExtResource("3_2q2xt")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l8kg1"]
+atlas = ExtResource("4_l8kg1")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkbat"]
+atlas = ExtResource("5_fkbat")
+region = Rect2(0, 0, 1473, 1100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m7eok"]
+atlas = ExtResource("6_m7eok")
+region = Rect2(0, 0, 1553, 1160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ayhj"]
+atlas = ExtResource("7_6ayhj")
+region = Rect2(0, 0, 1553, 1160)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6q8q7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8f6tp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2q2xt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l8kg1")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkbat")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m7eok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ayhj")
+}],
+"loop": 1,
+"name": &"Combate",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_umkn5"]
+size = Vector2(960.0001, 1070.9999)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8uklq"]
+size = Vector2(1540.0078, 1072.9998)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x61so"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5t7cg"]
+bg_color = Color(0, 1, 0.17254902, 1)
+
+[node name="Hachiware" type="TextureRect" unique_id=938896394 groups=["personajes"]]
+offset_left = -1.0
+offset_right = 975.0
+offset_bottom = 1079.9999
+scale = Vector2(0.1, 0.1)
+script = ExtResource("2_8uklq")
+nombre_personaje = "hachiware"
+
+[node name="Movimiento" type="AnimatedSprite2D" parent="." unique_id=934318088]
+position = Vector2(534.0158, 527.66943)
+scale = Vector2(1.0007063, 1.0494229)
+sprite_frames = SubResource("SpriteFrames_6q8q7")
+animation = &"Combate"
+frame = 2
+frame_progress = 0.19395521
+
+[node name="cuerpo" type="Area2D" parent="." unique_id=556111345]
+position = Vector2(282, 274)
+collision_mask = 0
+
+[node name="cuerpo" type="CollisionShape2D" parent="cuerpo" unique_id=2049386874]
+position = Vector2(208, 260.5)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_umkn5")
+
+[node name="ataque" type="Area2D" parent="." unique_id=1200976004]
+position = Vector2(-32.5, 274)
+collision_layer = 0
+
+[node name="ataquecolicion" type="CollisionShape2D" parent="ataque" unique_id=1684011474]
+position = Vector2(1772.4976, 265.99988)
+scale = Vector2(0.99999785, 0.99999785)
+shape = SubResource("RectangleShape2D_8uklq")
+debug_color = Color(0.9882353, 0, 0, 0.41960785)
+
+[node name="Tijeras" type="TextureRect" parent="." unique_id=1386545768]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -163.92847
+offset_right = 333.0
+offset_bottom = 262.89294
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_ylom2")
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=943392066]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -100.0
+offset_right = 959.99994
+offset_bottom = -30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_x61so")
+theme_override_styles/fill = SubResource("StyleBoxFlat_5t7cg")
+step = 1.0
+show_percentage = false

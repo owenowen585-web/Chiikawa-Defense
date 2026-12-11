@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://b7gdx1t1a8v68"]
+
+[ext_resource type="Script" uid="uid://yo34uq3b8ujl" path="res://personaje_combate.gd" id="2_smm1e"]
+[ext_resource type="Texture2D" uid="uid://cfr55w6k6ycy7" path="res://Assets/personajes/Rakko/rakkocam3.png" id="2_tygy7"]
+[ext_resource type="Texture2D" uid="uid://bex3f4jttrxhn" path="res://Assets/Noche/tijera.png" id="3_n86cd"]
+[ext_resource type="Texture2D" uid="uid://ca4u3hgto8y4c" path="res://Assets/personajes/Rakko/rakkocam2.png" id="3_tygy7"]
+[ext_resource type="Texture2D" uid="uid://dnbv4t88ggiyy" path="res://Assets/personajes/Rakko/rakkocam1.png" id="4_f2tgu"]
+[ext_resource type="Texture2D" uid="uid://ch3bdrwaadwg6" path="res://Assets/personajes/Rakko/rakkocom1.png" id="5_o1yql"]
+[ext_resource type="Texture2D" uid="uid://btscq5x1mx5db" path="res://Assets/personajes/Rakko/rakkocom2.png" id="6_ch0sf"]
+[ext_resource type="Texture2D" uid="uid://cm24vdcc81yva" path="res://Assets/personajes/Rakko/rakkocom3.png" id="7_52gho"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rssln"]
+atlas = ExtResource("4_f2tgu")
+region = Rect2(0, 0, 960, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2tgu"]
+atlas = ExtResource("3_tygy7")
+region = Rect2(0, 0, 960, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1yql"]
+atlas = ExtResource("2_tygy7")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ch0sf"]
+atlas = ExtResource("5_o1yql")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52gho"]
+atlas = ExtResource("6_ch0sf")
+region = Rect2(0, 0, 1250, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3572"]
+atlas = ExtResource("7_52gho")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vdc74"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rssln")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2tgu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1yql")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ch0sf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52gho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3572")
+}],
+"loop": 1,
+"name": &"Combate",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_smm1e"]
+size = Vector2(970.00024, 1031)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n86cd"]
+size = Vector2(1540.0078, 1026.501)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcxun"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h7vyv"]
+bg_color = Color(0, 1, 0.17254902, 1)
+
+[node name="Rakko" type="TextureRect" unique_id=582610690 groups=["personajes"]]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.1, 0.1)
+script = ExtResource("2_smm1e")
+nombre_personaje = "rakko"
+
+[node name="Movimiento" type="AnimatedSprite2D" parent="." unique_id=2018025262]
+position = Vector2(491, 509.6146)
+scale = Vector2(1.0187501, 1.0247192)
+sprite_frames = SubResource("SpriteFrames_vdc74")
+animation = &"Caminar"
+frame_progress = 0.13238348
+
+[node name="cuerpo" type="Area2D" parent="." unique_id=1488703444]
+position = Vector2(282, 274)
+collision_mask = 0
+
+[node name="cuerpo" type="CollisionShape2D" parent="cuerpo" unique_id=1141724921]
+position = Vector2(203.00006, 240.50009)
+scale = Vector2(0.99999964, 0.99999964)
+shape = SubResource("RectangleShape2D_smm1e")
+
+[node name="ataque" type="Area2D" parent="." unique_id=1174781203]
+position = Vector2(-32.5, 274)
+collision_layer = 0
+
+[node name="ataquecolicion" type="CollisionShape2D" parent="ataque" unique_id=635345373]
+position = Vector2(1772.4972, 242.75052)
+scale = Vector2(0.99999774, 0.99999774)
+shape = SubResource("RectangleShape2D_n86cd")
+debug_color = Color(0.9882353, 0, 0, 0.41960785)
+
+[node name="Tijeras" type="TextureRect" parent="." unique_id=1182150197]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -163.92847
+offset_right = 333.0
+offset_bottom = 262.89294
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_n86cd")
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=279364590]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -100.0
+offset_right = 959.99994
+offset_bottom = -30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_kcxun")
+theme_override_styles/fill = SubResource("StyleBoxFlat_h7vyv")
+step = 1.0
+show_percentage = false

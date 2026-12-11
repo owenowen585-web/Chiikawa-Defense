@@ -1,0 +1,315 @@
+[gd_scene format=3 uid="uid://7pqoa8ybfw04"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_fbscl"]
+[ext_resource type="Script" uid="uid://lbjeodvwx0an" path="res://musica.gd" id="2_cc5c7"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_x6txc"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="4_cc5c7"]
+
+[node name="Musica" type="TextureRect" unique_id=1011411627]
+offset_right = 787.0
+offset_bottom = 714.0
+texture = ExtResource("1_fbscl")
+script = ExtResource("2_cc5c7")
+
+[node name="Label" type="Label" parent="." unique_id=1349179182]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 32.0
+offset_top = 35.0
+offset_right = -1116.6641
+offset_bottom = -620.424
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 50
+text = " Volumen Musica"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu2" type="Label" parent="." unique_id=413435810]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 71.0
+offset_top = 122.23422
+offset_right = -915.66406
+offset_bottom = -533.1898
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 30
+text = "Musica Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="HSlider" parent="Menu2" unique_id=453556779]
+modulate = Color(0.18431373, 0.5137255, 1, 1)
+layout_mode = 0
+offset_left = -1.0
+offset_top = 42.765778
+offset_right = 215.33334
+offset_bottom = 82.43245
+scale = Vector2(3, 3)
+max_value = 4.0
+value = 2.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="Normal" type="Label" parent="Menu2" unique_id=697457985]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 270.0
+offset_top = 132.76578
+offset_right = -956.36804
+offset_bottom = 104.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Normal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Silencio" type="Label" parent="Menu2" unique_id=1267702174]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = -35.0
+offset_top = 132.76578
+offset_right = -1251.368
+offset_bottom = 104.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Silencio"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Alto" type="Label" parent="Menu2" unique_id=1476736901]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 591.0
+offset_top = 131.76578
+offset_right = -679.36804
+offset_bottom = 103.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Alto"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Combate2" type="Label" parent="." unique_id=1951524738]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 73.0
+offset_top = 309.0
+offset_right = -910.66406
+offset_bottom = -352.424
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 30
+text = "Musica Combate"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Combate" type="HSlider" parent="Combate2" unique_id=2137153286]
+modulate = Color(0.18431373, 0.5137255, 1, 1)
+layout_mode = 0
+offset_left = -1.0
+offset_top = 24.999985
+offset_right = 215.33334
+offset_bottom = 64.66667
+scale = Vector2(3, 3)
+max_value = 4.0
+value = 2.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="Normal" type="Label" parent="Combate2" unique_id=153382898]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 270.0
+offset_top = 132.76578
+offset_right = -956.36804
+offset_bottom = 104.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Normal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Silencio" type="Label" parent="Combate2" unique_id=568828091]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = -35.0
+offset_top = 132.76578
+offset_right = -1251.368
+offset_bottom = 104.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Silencio"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Alto" type="Label" parent="Combate2" unique_id=328098737]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 591.0
+offset_top = 131.76578
+offset_right = -679.36804
+offset_bottom = 103.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Alto"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Noche2" type="Label" parent="." unique_id=1702043568]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 73.0
+offset_top = 492.0
+offset_right = -910.66406
+offset_bottom = -169.42401
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 30
+text = "Musica Noche"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Noche" type="HSlider" parent="Noche2" unique_id=1563074386]
+modulate = Color(0.18431373, 0.5137255, 1, 1)
+layout_mode = 0
+offset_left = -2.0
+offset_top = 27.0
+offset_right = 214.33334
+offset_bottom = 66.66669
+scale = Vector2(3, 3)
+max_value = 4.0
+value = 2.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="Normal" type="Label" parent="Noche2" unique_id=1305838787]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 270.0
+offset_top = 132.76578
+offset_right = -956.36804
+offset_bottom = 104.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Normal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Silencio" type="Label" parent="Noche2" unique_id=755640306]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = -35.0
+offset_top = 132.76578
+offset_right = -1251.368
+offset_bottom = 104.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Silencio"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Alto" type="Label" parent="Noche2" unique_id=1695041554]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 591.0
+offset_top = 131.76578
+offset_right = -679.36804
+offset_bottom = 103.645775
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 20
+text = "Alto"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Regresar" type="TextureButton" parent="." unique_id=692147866]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 42.000004
+offset_right = 2111.0
+offset_bottom = 456.00006
+scale = Vector2(0.15, 0.15)
+texture_normal = ExtResource("4_cc5c7")
+
+[node name="Label" type="Label" parent="Regresar" unique_id=1236393673]
+layout_mode = 0
+offset_left = 33.333374
+offset_top = 20.000244
+offset_right = 1605.3335
+offset_bottom = 413.3335
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_x6txc")
+theme_override_font_sizes/font_size = 150
+text = "Regresar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="value_changed" from="Menu2/Menu" to="." method="_on_menu_value_changed"]
+[connection signal="value_changed" from="Combate2/Combate" to="." method="_on_combate_value_changed"]
+[connection signal="value_changed" from="Noche2/Noche" to="." method="_on_noche_value_changed"]
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]

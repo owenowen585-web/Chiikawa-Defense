@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://dgmyqyhkwy1e2"]
+
+[ext_resource type="Script" uid="uid://yo34uq3b8ujl" path="res://personaje_combate.gd" id="2_w65ro"]
+[ext_resource type="Texture2D" uid="uid://dd0ebnsn0kbhi" path="res://Assets/Noche/papel.png" id="3_f2uq4"]
+[ext_resource type="Texture2D" uid="uid://bxgppnn814m4f" path="res://Assets/personajes/Chikawa/ChikawaCam1.png" id="4_mwkt5"]
+[ext_resource type="Texture2D" uid="uid://dpibf60tv55wf" path="res://Assets/personajes/Chikawa/ChikawaCam2.png" id="5_6q8q7"]
+[ext_resource type="Texture2D" uid="uid://b4schsdic58to" path="res://Assets/personajes/Chikawa/ChikawaCam3.png" id="6_fijvx"]
+[ext_resource type="Texture2D" uid="uid://cixhn6530q5fu" path="res://Assets/personajes/Chikawa/ChikawaCom1.png" id="8_7usp0"]
+[ext_resource type="Texture2D" uid="uid://blp1v007pb34a" path="res://Assets/personajes/Chikawa/ChikawaCom2.png" id="9_n743h"]
+[ext_resource type="Texture2D" uid="uid://dkgei1733nvid" path="res://Assets/personajes/Chikawa/ChikawaCom3.png" id="10_wlogs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7usp0"]
+atlas = ExtResource("4_mwkt5")
+region = Rect2(0, 0, 412, 385)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n743h"]
+atlas = ExtResource("5_6q8q7")
+region = Rect2(0, 0, 412, 384)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wlogs"]
+atlas = ExtResource("6_fijvx")
+region = Rect2(0, 0, 412, 383)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tptbf"]
+atlas = ExtResource("8_7usp0")
+region = Rect2(0, 0, 452, 446)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4giw"]
+atlas = ExtResource("9_n743h")
+region = Rect2(0, 0, 451, 444)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o4cco"]
+atlas = ExtResource("10_wlogs")
+region = Rect2(0, 0, 448, 445)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2r1ho"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7usp0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n743h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wlogs")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tptbf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4giw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o4cco")
+}],
+"loop": 1,
+"name": &"Combate",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cg0yg"]
+size = Vector2(950, 1070.9999)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w65ro"]
+size = Vector2(4020.005, 1072.9998)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2r1ho"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p6ucu"]
+bg_color = Color(0, 1, 0.17254902, 1)
+
+[node name="Chikawa" type="TextureRect" unique_id=938896394 groups=["personajes"]]
+offset_left = -1.0
+offset_right = 975.0
+offset_bottom = 1099.0
+scale = Vector2(0.1, 0.1)
+script = ExtResource("2_w65ro")
+
+[node name="Movimiento" type="AnimatedSprite2D" parent="." unique_id=191162666]
+position = Vector2(469.99945, 539.99994)
+scale = Vector2(2.7999997, 2.7999997)
+sprite_frames = SubResource("SpriteFrames_2r1ho")
+animation = &"Combate"
+
+[node name="cuerpo" type="Area2D" parent="." unique_id=534275640]
+position = Vector2(282, 274)
+collision_mask = 0
+
+[node name="cuerpo" type="CollisionShape2D" parent="cuerpo" unique_id=1006319293]
+position = Vector2(203, 270.4999)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_cg0yg")
+
+[node name="ataque" type="Area2D" parent="." unique_id=1396295009]
+position = Vector2(-32.5, 274)
+collision_layer = 0
+
+[node name="ataquecolicion" type="CollisionShape2D" parent="ataque" unique_id=1850585609]
+position = Vector2(3002.4995, 265.99997)
+scale = Vector2(0.99999875, 0.99999875)
+shape = SubResource("RectangleShape2D_w65ro")
+debug_color = Color(0.9882353, 0, 0, 0.41960785)
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=1862052625]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -100.0
+offset_right = 959.99994
+offset_bottom = -30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_2r1ho")
+theme_override_styles/fill = SubResource("StyleBoxFlat_p6ucu")
+step = 1.0
+show_percentage = false
+
+[node name="Papel" type="TextureRect" parent="." unique_id=258991257]
+layout_mode = 0
+offset_left = 10.000002
+offset_top = -167.48576
+offset_right = 335.0
+offset_bottom = 261.97845
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_f2uq4")

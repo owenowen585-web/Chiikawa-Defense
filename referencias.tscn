@@ -1,0 +1,246 @@
+[gd_scene format=3 uid="uid://o0fdjlptfje5"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_li3om"]
+[ext_resource type="Script" uid="uid://br1l0xthkwxfq" path="res://referencias.gd" id="2_ourqx"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_u3wbs"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="4_6nmky"]
+[ext_resource type="Texture2D" uid="uid://diwaraw0g3r2l" path="res://Assets/Menu/image.png" id="4_u3wbs"]
+
+[node name="Referencias" type="TextureRect" unique_id=1015170047]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_li3om")
+script = ExtResource("2_ourqx")
+
+[node name="Musica" type="Label" parent="." unique_id=270001881]
+visible = false
+layout_mode = 0
+offset_left = 31.0
+offset_top = 29.0
+offset_right = 763.0
+offset_bottom = 596.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 25
+text = "
+
+Pistas de audio utilizadas en las distintas fases del juego 
+(menu.mp3, pelea.mp3, noche.mp3) acreditadas a sus 
+respectivos autores, compositores o fuentes originales.
+
+
+
+
+Guiños, chistes y referencias visuales/sonoras 
+inspirados en memes de internet y cultura gamer, 
+atribuidos a sus respectivas tendencias, 
+comunidades o creadores originales cuando aplique.
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="a" type="Label" parent="Musica" unique_id=362617125]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 16.0
+offset_right = 722.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(1, 0, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 50
+text = "MÚSICA Y AUDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="a2" type="Label" parent="Musica" unique_id=308573338]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 277.0
+offset_right = 722.0
+offset_bottom = 347.0
+theme_override_colors/font_color = Color(1, 0, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 50
+text = "MEMES Y REFERENCIAS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Herramientas" type="Label" parent="." unique_id=151210818]
+visible = false
+layout_mode = 0
+offset_left = 32.0
+offset_top = 65.0
+offset_right = 753.0
+offset_bottom = 608.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 25
+text = "
+
+Motor del juego: Godot Engine
+
+Compañías y marcas mencionadas: Reconocimiento a las
+ empresas, estudios y plataformas correspondientes 
+a las obras, franquicias y herramientas utilizadas 
+o referenciadas en el desarrollo.
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="a" type="Label" parent="Herramientas" unique_id=866460437]
+layout_mode = 0
+offset_left = -7.0
+offset_top = 59.0
+offset_right = 725.0
+offset_bottom = 129.0
+theme_override_colors/font_color = Color(1, 0, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 50
+text = "EMPRESAS Y HERRAMIENTAS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Franquicia" type="Label" parent="." unique_id=785904004]
+visible = false
+layout_mode = 0
+offset_left = 31.0
+offset_top = 88.0
+offset_right = 759.0
+offset_bottom = 561.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 25
+text = "
+
+Los personajes y el universo de referencia pertenecen a
+ sus respectivos creadores y titulares de derechos 
+(incluyendo la inspiración en el elenco de Chiikawa).
+
+Este proyecto es una obra no oficial realizada con 
+fines creativos y académicos, sin afiliación 
+comercial directa con los propietarios originales.
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="a" type="Label" parent="Franquicia" unique_id=536428324]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 14.0
+offset_right = 722.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(1, 0, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 50
+text = "PERSONAJES Y FRANQUICIA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Empresa" type="Label" parent="." unique_id=1866493714]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 46.0
+offset_right = 751.0
+offset_bottom = 344.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 30
+text = "
+Estudio: Crimson Cinderella Studio
+Creación y desarrollo: DmOwen
+Proyecto: Chiikawa Defence 
+(Fan Game / Proyecto académico)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="Empresa" unique_id=1963563887]
+layout_mode = 0
+offset_left = 102.0
+offset_top = 263.0
+offset_right = 5315.7495
+offset_bottom = 3172.9998
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("4_u3wbs")
+
+[node name="a" type="Label" parent="Empresa" unique_id=1338496283]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 2.0
+offset_right = 722.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(1, 0, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 50
+text = "CRÉDITOS DEL PROYECTO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Atras" type="TextureButton" parent="." unique_id=683492732]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 604.0
+offset_right = 1887.0
+offset_bottom = 1018.0
+scale = Vector2(0.13, 0.13)
+texture_normal = ExtResource("4_6nmky")
+
+[node name="Label" type="Label" parent="Atras" unique_id=76865022]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -0.00024414063
+offset_right = 1600.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 200
+text = "Atras"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Siguiente" type="TextureButton" parent="." unique_id=2062028770]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 604.0
+offset_right = 2134.0
+offset_bottom = 1018.0
+scale = Vector2(0.13, 0.13)
+texture_normal = ExtResource("4_6nmky")
+
+[node name="Label" type="Label" parent="Siguiente" unique_id=1288313715]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -0.00024414063
+offset_right = 1600.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 200
+text = "Siguiente"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Regresar" type="TextureButton" parent="." unique_id=2032366836]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 601.99994
+offset_right = 1647.0
+offset_bottom = 1015.99994
+scale = Vector2(0.13, 0.13)
+texture_normal = ExtResource("4_6nmky")
+
+[node name="Label" type="Label" parent="Regresar" unique_id=1424460826]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -0.00024414063
+offset_right = 1600.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_u3wbs")
+theme_override_font_sizes/font_size = 200
+text = "Regresar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Atras" to="." method="_on_atras_pressed"]
+[connection signal="pressed" from="Siguiente" to="." method="_on_siguiente_pressed"]
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]

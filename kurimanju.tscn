@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://cxgex1i1cia4w"]
+
+[ext_resource type="Script" uid="uid://yo34uq3b8ujl" path="res://personaje_combate.gd" id="2_u4517"]
+[ext_resource type="Texture2D" uid="uid://bntvdj6w22d3p" path="res://Assets/personajes/kujumanju/KujuCam1.png" id="2_yy0n1"]
+[ext_resource type="Texture2D" uid="uid://tb3ri8lqer30" path="res://Assets/personajes/kujumanju/KujuCam2.png" id="3_bdcqs"]
+[ext_resource type="Texture2D" uid="uid://dd0ebnsn0kbhi" path="res://Assets/Noche/papel.png" id="3_krrs6"]
+[ext_resource type="Texture2D" uid="uid://cajq45f3dgscf" path="res://Assets/personajes/kujumanju/KujuCam3.png" id="4_7vdsj"]
+[ext_resource type="Texture2D" uid="uid://b4aift2f4k826" path="res://Assets/personajes/kujumanju/KujuCom1.png" id="5_ctvg8"]
+[ext_resource type="Texture2D" uid="uid://bvugnala1b5i" path="res://Assets/personajes/kujumanju/KujuCom2.png" id="6_aqcou"]
+[ext_resource type="Texture2D" uid="uid://mqmo6qo7nhbs" path="res://Assets/personajes/kujumanju/KujuCom3.png" id="7_weyio"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yy0n1"]
+atlas = ExtResource("2_yy0n1")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdcqs"]
+atlas = ExtResource("3_bdcqs")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vdsj"]
+atlas = ExtResource("4_7vdsj")
+region = Rect2(0, 0, 1105, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctvg8"]
+atlas = ExtResource("5_ctvg8")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aqcou"]
+atlas = ExtResource("6_aqcou")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_weyio"]
+atlas = ExtResource("7_weyio")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_krrs6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yy0n1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdcqs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vdsj")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ctvg8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aqcou")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_weyio")
+}],
+"loop": 1,
+"name": &"Combate",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c7k3x"]
+size = Vector2(950, 1070.9999)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u4517"]
+size = Vector2(4020.005, 1072.9998)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tiaav"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oa3qm"]
+bg_color = Color(0, 1, 0.17254902, 1)
+
+[node name="Kurimanju" type="TextureRect" unique_id=938896394 groups=["personajes"]]
+offset_left = -1.0
+offset_right = 975.0
+offset_bottom = 1099.0
+scale = Vector2(0.1, 0.1)
+script = ExtResource("2_u4517")
+nombre_personaje = "kurimanju"
+
+[node name="Movimiento" type="AnimatedSprite2D" parent="." unique_id=1751223993]
+position = Vector2(513.225, 548.4413)
+scale = Vector2(0.97026366, 1.0653529)
+sprite_frames = SubResource("SpriteFrames_krrs6")
+animation = &"Combate"
+frame = 1
+frame_progress = 0.9701788
+
+[node name="cuerpo" type="Area2D" parent="." unique_id=1197165469]
+position = Vector2(282, 274)
+collision_mask = 0
+
+[node name="cuerpo" type="CollisionShape2D" parent="cuerpo" unique_id=1269439565]
+position = Vector2(203, 270.4999)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_c7k3x")
+
+[node name="ataque" type="Area2D" parent="." unique_id=1746333103]
+position = Vector2(-32.5, 274)
+collision_layer = 0
+
+[node name="ataquecolicion" type="CollisionShape2D" parent="ataque" unique_id=1761004154]
+position = Vector2(3002.4995, 265.99997)
+scale = Vector2(0.99999875, 0.99999875)
+shape = SubResource("RectangleShape2D_u4517")
+debug_color = Color(0.9882353, 0, 0, 0.41960785)
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=284284881]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -100.0
+offset_right = 959.99994
+offset_bottom = -30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_tiaav")
+theme_override_styles/fill = SubResource("StyleBoxFlat_oa3qm")
+step = 1.0
+show_percentage = false
+
+[node name="Papel" type="TextureRect" parent="." unique_id=59288019]
+layout_mode = 0
+offset_left = 10.000002
+offset_top = -167.48576
+offset_right = 335.0
+offset_bottom = 261.97845
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_krrs6")

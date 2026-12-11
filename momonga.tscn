@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://d2y74bbt1jq6t"]
+
+[ext_resource type="Script" uid="uid://yo34uq3b8ujl" path="res://personaje_combate.gd" id="2_b8car"]
+[ext_resource type="Texture2D" uid="uid://b35vt2ieocfkf" path="res://Assets/personajes/momonga/momongacam1.png" id="2_sh1ct"]
+[ext_resource type="Texture2D" uid="uid://5orm8qiqwri8" path="res://Assets/personajes/momonga/momongacam2.png" id="3_nebg0"]
+[ext_resource type="Texture2D" uid="uid://br7ocyfj6ocrt" path="res://Assets/Noche/piedra.png" id="3_v5v1u"]
+[ext_resource type="Texture2D" uid="uid://m3s6bbgldu07" path="res://Assets/personajes/momonga/momongacam3.png" id="4_fymup"]
+[ext_resource type="Texture2D" uid="uid://vgqy70muj1if" path="res://Assets/personajes/momonga/momongacom1.png" id="5_i1ipj"]
+[ext_resource type="Texture2D" uid="uid://d1iexuyx6ccsa" path="res://Assets/personajes/momonga/momongacom2.png" id="6_ud7r4"]
+[ext_resource type="Texture2D" uid="uid://dyphx88pin4sc" path="res://Assets/personajes/momonga/momongacom3.png" id="7_oix1a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sh1ct"]
+atlas = ExtResource("2_sh1ct")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nebg0"]
+atlas = ExtResource("3_nebg0")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fymup"]
+atlas = ExtResource("4_fymup")
+region = Rect2(0, 0, 1150, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1ipj"]
+atlas = ExtResource("5_i1ipj")
+region = Rect2(0, 0, 1371, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ud7r4"]
+atlas = ExtResource("6_ud7r4")
+region = Rect2(0, 0, 1371, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oix1a"]
+atlas = ExtResource("7_oix1a")
+region = Rect2(0, 0, 1366, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2qgoe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sh1ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nebg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fymup")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1ipj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ud7r4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oix1a")
+}],
+"loop": 1,
+"name": &"Combate",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b8car"]
+size = Vector2(1010.00073, 1010.0006)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v5v1u"]
+size = Vector2(660.0033, 1016.50073)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wjt6v"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k2087"]
+bg_color = Color(0, 1, 0.17254902, 1)
+
+[node name="Momonga" type="TextureRect" unique_id=1790245001 groups=["personajes"]]
+offset_right = 1024.0
+offset_bottom = 1042.0
+scale = Vector2(0.1, 0.1)
+script = ExtResource("2_b8car")
+nombre_personaje = "momonga"
+
+[node name="Movimiento" type="AnimatedSprite2D" parent="." unique_id=1575502174]
+position = Vector2(585.6743, 502.8872)
+scale = Vector2(1.0088314, 1.0099857)
+sprite_frames = SubResource("SpriteFrames_2qgoe")
+animation = &"Combate"
+frame_progress = 0.31851858
+
+[node name="cuerpo" type="Area2D" parent="." unique_id=1075265495]
+position = Vector2(282, 274)
+collision_mask = 0
+
+[node name="cuerpo" type="CollisionShape2D" parent="cuerpo" unique_id=223995565]
+position = Vector2(223.00003, 230.99991)
+scale = Vector2(0.9999991, 0.9999991)
+shape = SubResource("RectangleShape2D_b8car")
+
+[node name="ataque" type="Area2D" parent="." unique_id=163178122]
+position = Vector2(-32.5, 274)
+collision_layer = 0
+
+[node name="ataquecolicion" type="CollisionShape2D" parent="ataque" unique_id=431509504]
+position = Vector2(1372.499, 237.75049)
+scale = Vector2(0.99999815, 0.99999815)
+shape = SubResource("RectangleShape2D_v5v1u")
+debug_color = Color(0.9882353, 0, 0, 0.41960785)
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=1562866467]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -100.0
+offset_right = 959.99994
+offset_bottom = -30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_wjt6v")
+theme_override_styles/fill = SubResource("StyleBoxFlat_k2087")
+step = 1.0
+show_percentage = false
+
+[node name="Roca" type="TextureRect" parent="." unique_id=2123595545]
+layout_mode = 0
+offset_left = -9.837845
+offset_top = -160.0
+offset_right = 392.75677
+offset_bottom = 232.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_v5v1u")

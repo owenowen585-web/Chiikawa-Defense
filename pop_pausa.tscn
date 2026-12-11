@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://b6him3f2mft47"]
+
+[ext_resource type="Texture2D" uid="uid://bojh06rh27yv6" path="res://Assets/Pausa/Pausa.png" id="1_at6ok"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_1s6ts"]
+[ext_resource type="Script" uid="uid://dtowck8w0rh68" path="res://pop_pausa.gd" id="2_dhm6c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fyk51"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_33rjl"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3bvq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l1fvp"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6pq0y"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="PopPausa" type="TextureRect" unique_id=680999704]
+process_mode = 3
+offset_top = 10.0
+offset_bottom = 10.0
+texture = ExtResource("1_at6ok")
+script = ExtResource("2_dhm6c")
+
+[node name="Label" type="Label" parent="." unique_id=633973415]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.072
+anchor_bottom = 1.016
+offset_left = 6.0
+offset_top = 26.0
+offset_right = -831.656
+offset_bottom = -572.2
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_1s6ts")
+theme_override_font_sizes/font_size = 70
+text = "Pausa"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Reanudar" type="Button" parent="." unique_id=1167115615]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 142.0
+offset_right = 702.0
+offset_bottom = 299.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Configuracion" type="Button" parent="." unique_id=410101921]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 323.0
+offset_right = 702.0
+offset_bottom = 480.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[node name="Menu" type="Button" parent="." unique_id=1972126986]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 503.0
+offset_right = 702.0
+offset_bottom = 660.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_fyk51")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_33rjl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3bvq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_l1fvp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6pq0y")
+
+[connection signal="pressed" from="Reanudar" to="." method="_on_reanudar_pressed"]
+[connection signal="pressed" from="Configuracion" to="." method="_on_configuracion_pressed"]
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

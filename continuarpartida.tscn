@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://c47mos8nuk35q"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_tn04m"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_3wnpb"]
+[ext_resource type="Script" uid="uid://djfejopghjo3m" path="res://continuarpartida.gd" id="2_5jb3j"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="3_5jb3j"]
+[ext_resource type="Texture2D" uid="uid://dw5q23xb0xtod" path="res://Assets/Noche/moneda.png" id="4_8pvpd"]
+[ext_resource type="Texture2D" uid="uid://koqatnriuv06" path="res://Assets/Noche/comida.png" id="5_2faf3"]
+
+[node name="ContinuarPartida" type="TextureRect" unique_id=875991806]
+offset_right = 1124.2856
+offset_bottom = 714.0
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("1_tn04m")
+script = ExtResource("2_5jb3j")
+
+[node name="inicio" type="Label" parent="." unique_id=155870440]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 35.0
+offset_right = 1079.9999
+offset_bottom = 167.14285
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 80
+text = "¿Quieres Continuar?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Continuar" type="TextureButton" parent="." unique_id=1685955504]
+layout_mode = 0
+offset_left = 70.285614
+offset_top = 523.8932
+offset_right = 1670.2856
+offset_bottom = 937.8932
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("3_5jb3j")
+
+[node name="Label" type="Label" parent="Continuar" unique_id=459881181]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 150
+text = "Continuar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Regresar" type="TextureButton" parent="." unique_id=1644778558]
+layout_mode = 0
+offset_left = 573.1431
+offset_top = 521.3214
+offset_right = 2173.1436
+offset_bottom = 935.3214
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("3_5jb3j")
+
+[node name="Label" type="Label" parent="Regresar" unique_id=221835303]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 150
+text = "Regresar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Monedas" type="TextureRect" parent="." unique_id=1871549859]
+layout_mode = 0
+offset_left = 189.99988
+offset_top = 317.14294
+offset_right = 363.99988
+offset_bottom = 489.14294
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_8pvpd")
+
+[node name="monedasNum" type="Label" parent="Monedas" unique_id=1281002065]
+layout_mode = 0
+offset_left = 197.14285
+offset_top = -37.14285
+offset_right = 497.14285
+offset_bottom = 217.85712
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 100
+text = "= 120"
+vertical_alignment = 1
+
+[node name="Comida" type="TextureRect" parent="." unique_id=1080622291]
+layout_mode = 0
+offset_left = 610.0001
+offset_top = 300.0
+offset_right = 796.0001
+offset_bottom = 522.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_2faf3")
+
+[node name="comidaNum" type="Label" parent="Comida" unique_id=969072155]
+layout_mode = 0
+offset_left = 197.5
+offset_top = -12.499992
+offset_right = 497.5
+offset_bottom = 242.49997
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 100
+text = "= 120"
+vertical_alignment = 1
+
+[node name="Dia" type="Label" parent="." unique_id=793277198]
+layout_mode = 0
+offset_left = 55.285706
+offset_top = 167.14287
+offset_right = 427.14282
+offset_bottom = 290.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 50
+text = "Dia:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="diaNum" type="Label" parent="Dia" unique_id=1480364987]
+layout_mode = 0
+offset_left = 260.42856
+offset_top = -4.285721
+offset_right = 560.4286
+offset_bottom = 250.71425
+scale = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 100
+text = "7"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hora" type="Label" parent="." unique_id=1981894583]
+layout_mode = 0
+offset_left = 560.9999
+offset_top = 178.57144
+offset_right = 804.28564
+offset_bottom = 272.85715
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 50
+text = "Hora:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="horaNum" type="Label" parent="Hora" unique_id=1729129148]
+layout_mode = 0
+offset_left = 197.14285
+offset_top = -11.42857
+offset_right = 735.14294
+offset_bottom = 225.71428
+scale = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 100
+text = "Noche"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Estado" type="Label" parent="." unique_id=1744157389]
+layout_mode = 0
+offset_left = 282.42865
+offset_top = 404.2857
+offset_right = 598.57153
+offset_bottom = 527.1428
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 50
+text = "Estado:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="estadonom" type="Label" parent="Estado" unique_id=2014814079]
+layout_mode = 0
+offset_left = 254.7142
+offset_top = -4.285721
+offset_right = 851.85706
+offset_bottom = 250.71425
+scale = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_3wnpb")
+theme_override_font_sizes/font_size = 100
+text = "Descanzo"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Continuar" to="." method="_on_continuar_pressed"]
+[connection signal="pressed" from="Continuar" to="." method="_on_reintentar_pressed"]
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]

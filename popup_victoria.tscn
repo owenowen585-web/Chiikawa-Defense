@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://byp0mrmdjtmbj"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_iwhj0"]
+[ext_resource type="Script" uid="uid://bw3qr46phygiy" path="res://popup_victoria.gd" id="2_bce8k"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_ibknk"]
+[ext_resource type="Texture2D" uid="uid://c3u83lq3wyug" path="res://Assets/Combate/Victoria.png" id="3_bce8k"]
+[ext_resource type="Texture2D" uid="uid://dw5q23xb0xtod" path="res://Assets/Noche/moneda.png" id="4_scd77"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="5_ejd30"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ewc1f"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mqx01"]
+bg_color = Color(0, 1, 0.18431373, 1)
+
+[node name="PopupVictoria" type="TextureRect" unique_id=922469197]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_iwhj0")
+script = ExtResource("2_bce8k")
+
+[node name="inicio" type="Label" parent="." unique_id=1385442516]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 35.0
+offset_right = 754.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 70
+text = "Victoria"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1722911188]
+layout_mode = 0
+offset_left = 519.0
+offset_top = 465.0
+offset_right = 801.0
+offset_bottom = 714.0
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_bce8k")
+
+[node name="Total" type="Label" parent="." unique_id=1288587848]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 398.0
+offset_right = 488.0
+offset_bottom = 444.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "Total    ="
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="Total" unique_id=1355462659]
+layout_mode = 0
+offset_left = 155.0
+offset_top = -2.0
+offset_right = 329.0
+offset_bottom = 170.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_scd77")
+
+[node name="monedastotales" type="Label" parent="Total" unique_id=129538352]
+layout_mode = 0
+offset_left = 206.0
+offset_top = -3.0
+offset_right = 287.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "600"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc2" type="Label" parent="Total" unique_id=179517474]
+layout_mode = 0
+offset_left = -284.0
+offset_top = -139.0
+offset_right = 122.0
+offset_bottom = -93.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "Bono Casa (Daño Recibido):"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VidaCasa" type="ProgressBar" parent="." unique_id=908759948]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 308.0
+offset_right = 419.0
+offset_bottom = 364.0
+tooltip_text = "Vida Enemigo"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/background = SubResource("StyleBoxFlat_ewc1f")
+theme_override_styles/fill = SubResource("StyleBoxFlat_mqx01")
+step = 1.0
+show_percentage = false
+
+[node name="monedascasa" type="Label" parent="VidaCasa" unique_id=1858377877]
+layout_mode = 0
+offset_left = 431.0
+offset_top = -15.0
+offset_right = 512.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "500"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc4" type="Label" parent="VidaCasa" unique_id=526782509]
+layout_mode = 0
+offset_left = 297.0
+offset_top = -43.0
+offset_right = 406.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "="
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="porcentajecasa" type="Label" parent="VidaCasa" unique_id=647693830]
+layout_mode = 0
+offset_left = -2.0
+offset_right = 297.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "50%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="VidaCasa" unique_id=1322194743]
+layout_mode = 0
+offset_left = 383.00003
+offset_top = -136.0
+offset_right = 557.0
+offset_bottom = 36.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_scd77")
+
+[node name="VidaMoustro" type="ProgressBar" parent="." unique_id=2002626582]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 187.0
+offset_right = 416.0
+offset_bottom = 243.0
+tooltip_text = "Vida Enemigo"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/background = SubResource("StyleBoxFlat_ewc1f")
+theme_override_styles/fill = SubResource("StyleBoxFlat_mqx01")
+step = 1.0
+show_percentage = false
+
+[node name="monedasmoustro" type="Label" parent="VidaMoustro" unique_id=779992452]
+layout_mode = 0
+offset_left = 437.0
+offset_top = -16.0
+offset_right = 518.0
+offset_bottom = 37.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "500"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc5" type="Label" parent="VidaMoustro" unique_id=2088504942]
+layout_mode = 0
+offset_left = 298.0
+offset_top = -41.0
+offset_right = 411.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "="
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="VidaMoustro" unique_id=550822162]
+layout_mode = 0
+offset_left = -21.0
+offset_top = -49.0
+offset_right = 322.0
+offset_bottom = -3.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "Enemigo (Daño Hecho):"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="porcentajemoutro" type="Label" parent="VidaMoustro" unique_id=2021380358]
+layout_mode = 0
+offset_left = -2.0
+offset_right = 297.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 30
+text = "50%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="VidaMoustro" unique_id=1054828247]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 105.0
+offset_right = 558.0
+offset_bottom = 277.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_scd77")
+
+[node name="Label" type="Label" parent="." unique_id=394403180]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 367.0
+offset_right = 679.0
+offset_bottom = 396.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 20
+text = "_______________________________________________"
+
+[node name="Label2" type="Label" parent="." unique_id=1046093253]
+layout_mode = 0
+offset_left = 635.0
+offset_top = 125.0
+offset_right = 677.0
+offset_bottom = 396.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 50
+text = "+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="." unique_id=1518782243]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 585.0
+offset_right = 537.0
+offset_bottom = 677.5715
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 20
+text = "*La recompensa se calcula de acuerdo al daño 
+hecho y se da un bono por el estado de la casa*"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Continuar" type="TextureButton" parent="." unique_id=2023961578]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 469.0
+offset_right = 1679.0
+offset_bottom = 883.0
+scale = Vector2(0.25, 0.25)
+texture_normal = ExtResource("5_ejd30")
+
+[node name="Label" type="Label" parent="Continuar" unique_id=117767099]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 10.000061
+offset_right = 1592.0
+offset_bottom = 403.33337
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_ibknk")
+theme_override_font_sizes/font_size = 150
+text = "Continuar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Continuar" to="." method="_on_continuar_pressed"]

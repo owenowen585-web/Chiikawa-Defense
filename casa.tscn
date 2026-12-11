@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://n2gqo4hncido"]
+
+[ext_resource type="Script" uid="uid://cj56o6sp8qnbr" path="res://casa.gd" id="2_4ic5q"]
+[ext_resource type="Texture2D" uid="uid://dfxrtkh724wpr" path="res://Assets/personajes/casa/casa6.png" id="2_dw3ss"]
+[ext_resource type="Texture2D" uid="uid://cpagv75ow3cf0" path="res://Assets/personajes/casa/casa1.png" id="3_wwc0f"]
+[ext_resource type="Texture2D" uid="uid://c1c5nul6vwqgk" path="res://Assets/personajes/casa/casa5.png" id="4_uh6m2"]
+[ext_resource type="Texture2D" uid="uid://dtnmjnkl0prqq" path="res://Assets/personajes/casa/casa4.png" id="5_hekb4"]
+[ext_resource type="Texture2D" uid="uid://cvfiqo1foxjqg" path="res://Assets/personajes/casa/casa3.png" id="6_8vbf0"]
+[ext_resource type="Texture2D" uid="uid://dkwmjrq54ff11" path="res://Assets/personajes/casa/casa2.png" id="7_fbwq0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g16kk"]
+atlas = ExtResource("2_dw3ss")
+region = Rect2(0, 0, 1380, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wvy1w"]
+atlas = ExtResource("3_wwc0f")
+region = Rect2(0, 0, 1124, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_csklw"]
+atlas = ExtResource("4_uh6m2")
+region = Rect2(0, 0, 1140, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6quod"]
+atlas = ExtResource("5_hekb4")
+region = Rect2(0, 0, 1133, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8y3nc"]
+atlas = ExtResource("6_8vbf0")
+region = Rect2(0, 0, 1136, 750)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1klv"]
+atlas = ExtResource("7_fbwq0")
+region = Rect2(0, 0, 1141, 750)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2r1ho"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g16kk")
+}],
+"loop": 1,
+"name": &"0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wvy1w")
+}],
+"loop": 1,
+"name": &"100",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_csklw")
+}],
+"loop": 1,
+"name": &"20",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6quod")
+}],
+"loop": 1,
+"name": &"40",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8y3nc")
+}],
+"loop": 1,
+"name": &"60",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y1klv")
+}],
+"loop": 1,
+"name": &"80",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ic5q"]
+size = Vector2(322, 210)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_427ab"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ic5q"]
+bg_color = Color(0, 1, 0.17254902, 1)
+
+[node name="Casa" type="TextureRect" unique_id=1537683135]
+offset_right = 324.0
+offset_bottom = 207.0
+pivot_offset = Vector2(-210, -41)
+script = ExtResource("2_4ic5q")
+
+[node name="Daño" type="AnimatedSprite2D" parent="." unique_id=95526600]
+position = Vector2(160.8187, 105.49998)
+scale = Vector2(0.27333334, 0.27333337)
+sprite_frames = SubResource("SpriteFrames_2r1ho")
+animation = &"100"
+
+[node name="Area" type="Area2D" parent="." unique_id=2120323488]
+position = Vector2(162, 104)
+collision_mask = 0
+
+[node name="area" type="CollisionShape2D" parent="Area" unique_id=28170263]
+shape = SubResource("RectangleShape2D_4ic5q")
+
+[node name="Vida" type="ProgressBar" parent="." unique_id=1668715500]
+layout_mode = 0
+offset_top = -25.0
+offset_right = 323.0
+theme_override_styles/background = SubResource("StyleBoxFlat_427ab")
+theme_override_styles/fill = SubResource("StyleBoxFlat_4ic5q")
+max_value = 1000.0
+step = 1.0
+show_percentage = false

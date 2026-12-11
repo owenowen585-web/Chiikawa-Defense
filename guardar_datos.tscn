@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://dsbo66p0bg3at"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_vfr3c"]
+[ext_resource type="Script" uid="uid://ccvu0l4adssri" path="res://guardar_datos.gd" id="2_vfr3c"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="3_02wkg"]
+[ext_resource type="Texture2D" uid="uid://hlfhwomknyr" path="res://Assets/Menu/a.png" id="4_iw1n5"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="5_ce1gv"]
+
+[node name="GuardarDatos" type="TextureRect" unique_id=875991806]
+offset_right = 1124.2856
+offset_bottom = 714.0
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("1_vfr3c")
+script = ExtResource("2_vfr3c")
+
+[node name="inicio" type="Label" parent="." unique_id=155870440]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 35.0
+offset_right = 1079.9999
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("3_02wkg")
+theme_override_font_sizes/font_size = 50
+text = "¿Quieres Guardar Tu
+Progreso?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1684748528]
+layout_mode = 0
+offset_left = 625.71423
+offset_top = 190.00003
+offset_right = 1225.7142
+offset_bottom = 790.0
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_iw1n5")
+
+[node name="desc" type="Label" parent="." unique_id=807499971]
+layout_mode = 0
+offset_left = 54.285713
+offset_top = 622.8572
+offset_right = 1074.2856
+offset_bottom = 677.5715
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("3_02wkg")
+theme_override_font_sizes/font_size = 30
+text = "*Guardar y no Guardar te regresan a menu principal*"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Guardar" type="TextureButton" parent="." unique_id=1685955504]
+layout_mode = 0
+offset_left = 100.285706
+offset_top = 192.46436
+offset_right = 1700.2859
+offset_bottom = 606.46436
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("5_ce1gv")
+
+[node name="Label" type="Label" parent="Guardar" unique_id=459881181]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("3_02wkg")
+theme_override_font_sizes/font_size = 150
+text = "Guardar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="No Guardar" type="TextureButton" parent="." unique_id=1152597908]
+layout_mode = 0
+offset_left = 96.00003
+offset_top = 339.89288
+offset_right = 1696.0
+offset_bottom = 753.8929
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("5_ce1gv")
+
+[node name="Label" type="Label" parent="No Guardar" unique_id=557032962]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("3_02wkg")
+theme_override_font_sizes/font_size = 150
+text = "No Guardar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Regresar" type="TextureButton" parent="." unique_id=1644778558]
+layout_mode = 0
+offset_left = 96.00003
+offset_top = 485.60706
+offset_right = 1696.0
+offset_bottom = 899.60706
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("5_ce1gv")
+
+[node name="Label" type="Label" parent="Regresar" unique_id=221835303]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("3_02wkg")
+theme_override_font_sizes/font_size = 150
+text = "Regresar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Guardar" to="." method="_on_guardar_pressed"]
+[connection signal="pressed" from="Guardar" to="." method="_on_reintentar_pressed"]
+[connection signal="pressed" from="No Guardar" to="." method="_on_no_guardar_pressed"]
+[connection signal="pressed" from="No Guardar" to="." method="_on_menu_pressed"]
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]

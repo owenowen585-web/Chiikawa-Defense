@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://6xp1gk805id3"]
+
+[ext_resource type="Texture2D" uid="uid://bjcx1vu15tu2l" path="res://Assets/Noche/popups.png" id="1_h1i3j"]
+[ext_resource type="FontFile" uid="uid://cq6tgkrtibrrs" path="res://Assets/Font/M_PLUS_Rounded_1c/MPLUSRounded1c-ExtraBold.ttf" id="2_q08jk"]
+[ext_resource type="Script" uid="uid://bhw4jww3ym6m" path="res://nuevo_juego.gd" id="2_ykwf7"]
+[ext_resource type="Texture2D" uid="uid://d860ah8ii0j6" path="res://Assets/Noche/boton.png" id="3_ykwf7"]
+
+[node name="NuevoJuego" type="TextureRect" unique_id=875991806]
+offset_right = 1598.0
+offset_bottom = 714.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_h1i3j")
+script = ExtResource("2_ykwf7")
+
+[node name="inicio" type="Label" parent="." unique_id=473995379]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 38.0
+offset_right = 1534.0
+offset_bottom = 321.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_q08jk")
+theme_override_font_sizes/font_size = 100
+text = "¿Quieres empezar una
+nueva partida?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="." unique_id=716468580]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 568.0
+offset_right = 1524.0
+offset_bottom = 668.0
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_q08jk")
+theme_override_font_sizes/font_size = 50
+text = "*Se borrara el progreso de tu partida anterior*"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Si" type="TextureButton" parent="." unique_id=733547608]
+layout_mode = 0
+offset_left = 110.71423
+offset_top = 367.32153
+offset_right = 1710.7145
+offset_bottom = 781.32153
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("3_ykwf7")
+
+[node name="Label" type="Label" parent="Si" unique_id=44959715]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_q08jk")
+theme_override_font_sizes/font_size = 150
+text = "Si"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="No" type="TextureButton" parent="." unique_id=42549654]
+layout_mode = 0
+offset_left = 808.1426
+offset_top = 361.60718
+offset_right = 2408.1426
+offset_bottom = 775.6072
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("3_ykwf7")
+
+[node name="Label" type="Label" parent="No" unique_id=1280432710]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -0.00024414063
+offset_right = 1588.0
+offset_bottom = 393.333
+theme_override_colors/font_color = Color(0.29803923, 0.19215687, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_q08jk")
+theme_override_font_sizes/font_size = 150
+text = "No"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Si" to="." method="_on_si_pressed"]
+[connection signal="pressed" from="No" to="." method="_on_no_pressed"]
